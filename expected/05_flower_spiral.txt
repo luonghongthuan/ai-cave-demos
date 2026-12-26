@@ -1,0 +1,23 @@
+from the edge to the centre
+char  colour   distance   angle   turn from previous
+玉    faint       518   126.8   
+花    faint       488   264.1    137.4
+寒    faint       475    41.6    137.5
+玉    faint       450   178.5    136.9
+月    faint       439   316.5    138.0
+暖    faint       416    93.9    137.4
+我    pink        391   231.2    137.4
+你    teal        375     9.5    138.3
+還    teal        349   145.6    136.1
+愛    pink        324   284.3    138.7
+來    teal        305    61.6    137.3
+嗎    teal        271   199.8    138.3
+你    pink        238   337.3    137.5
+玉    teal        207   113.3    136.0
+花    pink        153   251.0    137.6
+
+golden angle            : 137.5
+largest miss, 14 turns  : 1.5
+random layouts as close : 0 of 100,000
+teal only, in this order : 你還來嗎玉
+pink only, in this order : 我愛你花
