@@ -4,6 +4,8 @@ Five small Python programs behind the post "Plato's cave and the AI rumours of D
 ([English](https://luonghongthuan.com/en/blog/ai-rumours-plato-cave-fact-check/),
 [Tiếng Việt](https://luonghongthuan.com/vi/blog/ai-rumours-plato-cave-fact-check/)).
 
+Video: [English, 11 minutes](https://youtu.be/B9nUC242FsE), [Tiếng Việt, 10 phút](https://youtu.be/KlsnHrxw5VY).
+
 Demos 1 to 4 are toys. Each one shows a single mechanism on a laptop CPU; none of them measures a real AI lab or a real product. Demo 5 checks one viral claim against a public image.
 
 ## Run
