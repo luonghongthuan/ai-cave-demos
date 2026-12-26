@@ -1,0 +1,6 @@
+what the prisoner sees              dimensions found   error vs real shape
+100 shadows, light never moves                     2                55.7%
+2 shadows, light moves                             3                 3.2%
+5 shadows, light moves                             3                 0.6%
+20 shadows, light moves                            3                 0.3%
+100 shadows, light moves                           3                 0.1%

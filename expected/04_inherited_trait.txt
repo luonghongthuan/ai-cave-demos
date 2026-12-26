@@ -1,0 +1,5 @@
+network                             digit accuracy (mean of 5)     min     max
+teacher, trained on digits                               98.4%   98.0%   98.9%
+student before copying                                    9.2%    3.1%   12.6%
+student, same starting weights                           96.8%   96.1%   97.2%
+student, different weights                                8.3%    3.5%   12.0%
